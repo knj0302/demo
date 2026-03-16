@@ -1,0 +1,8 @@
+select * from dual;
+
+
+CREATE TABLE MEMBER (
+    ID VARCHAR2(50) PRIMARY KEY,
+    PASSWORD VARCHAR2(100),
+    NAME VARCHAR2(50)
+);
