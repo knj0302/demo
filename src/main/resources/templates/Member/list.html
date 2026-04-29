@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h2>회원조회</h2>
+
+	<!-- id / 성명 / 이메일 / 회원가입일(년월일) -->
+
+	<table>
+		<tr>
+			<!-- <th>순번</th> -->
+			<th>아이디</th>
+			<th>성명</th>
+			<th>이메일</th>
+			<th>회원가입일자</th>
+		</tr>
+		<tr th:each="member : ${list}">
+			<td th:text="${member.id}"></td><!-- thymleaf => th  -->
+			<td th:text="${member.name}"></td><!-- thymleaf => th  -->
+			<td th:text="${member.email}"></td><!-- thymleaf => th  -->
+			<td th:text="${member.regdate}"></td><!-- thymleaf => th  -->
+		</tr>
+	
+
+	</table>
+
+</body>
+</html>

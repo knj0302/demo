@@ -1,0 +1,33 @@
+DB
+|
+|
+|
+spring boot (back rest api) : MC
+|
+|json(401)
+|
+vue (front nodejs) : V
+
+
+회원가입
+로그인
+로그아웃
+
+메인화면 : 정상로그인되었을때
+조회1 : 회원목록
+
+인덱스
+
+
+localhost:포트번호/login
+vue환경세팅(vscode) vite프로젝트
+1.로그인 login.vue
+로그인로직->spring->db->vue(형식 : json) 아이디, 이름, 패스워드, 가입일자
+"홍길동"님 환영합니다.
+
+
+프로젝트경로 : C:\dev_2026\project
+
+
+
+
